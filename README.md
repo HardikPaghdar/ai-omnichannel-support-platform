@@ -63,6 +63,8 @@ npm test
 
 Tests run against a real ephemeral local HTTP server, so no live integrations are required. Check the GitHub Actions workflow for the latest CI result.
 
+[LinkedIn-ready personal post graphic (1080 × 1350)](docs/linkedin_1080x1350.png)
+
 ## Screenshot policy
 
 `docs/dashboard.png` is a **clearly labeled dashboard preview** rendered from the same synthetic seed data and UI layout. This environment restricted Chromium navigation, so it is **not** represented as a direct browser screenshot. Launch the application to inspect the actual interactive interface.
